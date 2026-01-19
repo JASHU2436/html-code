@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body{
+            margin: auto;
+            background-image: url("https://cdn.pixabay.com/photo/2018/01/14/23/12/nature-3082832_1280.jpg");
+            min-height: 100vh;
+            background-size:cover ;
+            background-attachment: fixed;
+        }
+        .parent-container{
+            margin: auto;
+            width: 35%;
+            margin-top: 5%;
+            padding: 5px;
+            border-radius: 10px;
+        }
+        .parent-container h2{
+            font-size: 2rem;
+            text-align: center;
+            color: black;
+            font-family: sans-serif;
+        }
+        .form-field{
+            margin-bottom: 15px;
+        }
+        .form-field input{
+            padding: 5px;
+            width: 90%;
+            font-size: 1.3rem;
+        }
+        .form-dropdown select{
+            padding: 10px;
+            width: 95%;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+        .parent-container button{
+            background-color: wheat;
+            padding: 5px;
+            color: red;
+            width: 25%;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <form class="parent-container" action="https://www.google.com">
+    <h2>REGISTRATION FORM</h2>
+<div class="form-field">
+    <input type="text" placeholder="Enter Name:" name="firstname">
+</div>
+<div class="form-field">
+    <input type="email" placeholder="Enter Email:" name="email">
+</div>
+<div class="form-field">
+    <input type="password" placeholder="Enter Password:" name="password">
+</div>
+<div class="form-dropdown">
+    <select name="city">
+        <option value="">Select Your City:</option>
+        <option value="vijayawada">Vijayawada</option>
+        <option value="hyderbad">Hyderbad</option>
+        <option value="vizag">Vizag</option>
+    </select>
+</div>
+    <button>submit</button><br>
+    </form>
+<marquee>
+    <h2 style="color:white;">SAVE NATURE</h2>
+</marquee>
+</body>
+</html>
